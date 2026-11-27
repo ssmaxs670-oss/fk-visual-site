@@ -88,6 +88,40 @@
   </div>
   <div class="marquee tilt" aria-hidden="true"><div class="track"><span>Логотипи</span><span>Фірмовий стиль</span><span>Пости і сторіс</span><span>Рекламні банери</span><span>Фотокартки товарів</span><span>Обробка фото</span><span>Дизайн, що продає</span></div></div>
 </section>
+<section class="graph pg-sec" id="playground">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="kicker">Брендбокс · спробуйте самі</span><h2>Зберіть свій бренд за 10 секунд</h2></div>
+      <p class="lead">Впишіть назву, оберіть знак, кольори та шрифт — і подивіться, як ваш бренд виглядатиме на візитці, в Instagram і на фірмовому пакеті.</p></div>
+    <div class="pg">
+      <div class="pg-controls">
+        <label class="pg-field"><span>Назва бренду</span><input id="pgName" maxlength="16" value="Ваш бренд" autocomplete="off"></label>
+        <div class="pg-group"><span>Знак</span><div class="pg-marks" role="radiogroup" aria-label="Знак"><button type="button" role="radio" data-mark="orbit" aria-checked="true" aria-label="Орбіта" title="Орбіта"></button><button type="button" role="radio" data-mark="leaf" aria-checked="false" aria-label="Листок" title="Листок"></button><button type="button" role="radio" data-mark="bolt" aria-checked="false" aria-label="Імпульс" title="Імпульс"></button><button type="button" role="radio" data-mark="mono" aria-checked="false" aria-label="Монограма" title="Монограма"></button><button type="button" role="radio" data-mark="wave" aria-checked="false" aria-label="Хвиля" title="Хвиля"></button><button type="button" role="radio" data-mark="spark" aria-checked="false" aria-label="Іскра" title="Іскра"></button></div></div>
+        <div class="pg-group"><span>Палітра</span><div class="pg-pals" role="radiogroup" aria-label="Палітра"><button type="button" role="radio" data-pal="cyan" aria-checked="true" style="--a:#0E0F11;--b:#14D4DC" aria-label="Бірюза" title="Бірюза"><i></i><em>Бірюза</em></button><button type="button" role="radio" data-pal="coffee" aria-checked="false" style="--a:#2B211B;--b:#E8B04B" aria-label="Кава" title="Кава"><i></i><em>Кава</em></button><button type="button" role="radio" data-pal="lime" aria-checked="false" style="--a:#1B2340;--b:#D8FF5B" aria-label="Нічний лайм" title="Нічний лайм"><i></i><em>Нічний лайм</em></button><button type="button" role="radio" data-pal="sage" aria-checked="false" style="--a:#F5F1E8;--b:#2F4A36" aria-label="Шавлія" title="Шавлія"><i></i><em>Шавлія</em></button><button type="button" role="radio" data-pal="rose" aria-checked="false" style="--a:#FBE9ED;--b:#E2516E" aria-label="Пудра" title="Пудра"><i></i><em>Пудра</em></button><button type="button" role="radio" data-pal="orange" aria-checked="false" style="--a:#FF5B2E;--b:#111317" aria-label="Помаранч" title="Помаранч"><i></i><em>Помаранч</em></button></div></div>
+        <div class="pg-group"><span>Шрифт</span><div class="pg-fonts" role="radiogroup" aria-label="Шрифт"><button type="button" role="radio" data-font="geo" aria-checked="true">Геометричний</button><button type="button" role="radio" data-font="serif" aria-checked="false">Елегантний</button><button type="button" role="radio" data-font="wide" aria-checked="false">Мінімалізм</button></div></div>
+        <div class="pg-actions">
+          <button type="button" class="btn btn-line" id="pgRandom">🎲 Випадковий стиль</button>
+          <a class="btn btn-cyan" id="pgOrder" href="order.html?s=Logo%20Business#form">Хочу такий стиль <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <p class="pg-note">Це швидкий ескіз. Справжній логотип ми розробляємо під ваш бізнес, аудиторію та конкурентів.</p>
+      </div>
+      <div class="pg-stage" id="pgStage" aria-live="polite">
+        <div class="pg-tile pg-logo"><span class="pg-label">Логотип</span><div class="pg-lockup"><div class="pg-mark"></div><b class="pg-word"></b></div></div>
+        <div class="pg-tile pg-cardwrap"><span class="pg-label">Візитка</span>
+          <div class="pg-card back"><div class="pg-mark sm"></div><div><b class="pg-word"></b><small>hello@brand.ua · +380 00 000 00 00</small></div></div>
+          <div class="pg-card front"><div class="pg-lockup"><div class="pg-mark sm"></div><b class="pg-word"></b></div></div>
+        </div>
+        <div class="pg-tile pg-insta"><span class="pg-label">Instagram</span>
+          <div class="pg-prof"><div class="pg-ava"><div class="pg-mark xs"></div></div><div><b class="pg-handle"></b><small>Офіційна сторінка бренду</small></div></div>
+          <div class="pg-grid"><i class="t1"><b class="pg-word"></b></i><i class="t2">−20%</i><i class="t3"><div class="pg-mark xs"></div></i><i class="t4">NEW</i><i class="t5"><div class="pg-mark xs"></div></i><i class="t6">SALE</i></div>
+        </div>
+        <div class="pg-tile pg-bagwrap"><span class="pg-label">Упаковка</span>
+          <svg class="pg-handles" viewBox="0 0 200 60" aria-hidden="true"><path d="M60 60 V30 Q60 6 100 6 Q140 6 140 30 V60" fill="none" stroke-width="8"/></svg>
+          <div class="pg-bag"><div class="pg-lockup col"><div class="pg-mark"></div><b class="pg-word"></b></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
 <section>
   <div class="wrap">
@@ -124,7 +158,7 @@
 <section class="dark">
   <div class="wrap">
     <div class="sec-head"><div><span class="kicker">Популярні послуги</span><h2>Орієнтовні ціни</h2></div>
-      <p class="lead">Точну вартість рахуємо після короткого брифу — без прихованих доплат.</p></div>
+      <div><p class="lead" style="margin-bottom:18px">Точну вартість рахуємо після короткого брифу — без прихованих доплат.</p><a class="btn btn-cyan" href="services.html#calc">Порахувати вартість <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
     <dl class="prices">
       <div class="reveal"><dt>Логотип</dt><dd>1 500–3 000 грн<small>3–7 днів</small></dd></div>
       <div class="reveal"><dt>Дизайн поста</dt><dd>200–500 грн<small>від 1 дня</small></dd></div>
